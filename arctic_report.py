@@ -33,10 +33,11 @@ print('ARCTIC COMMUNITIES REPORT')
 print()
 
 
+
 # ---- 2. Overview ----
 
 print('Total number of communities:', len(communities))
-print('Total population:', communities['population'].sum())
+print(f"Total population:, {communities['population'].sum():,}")
 print()
 
 
