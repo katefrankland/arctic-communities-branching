@@ -33,10 +33,11 @@ print('ARCTIC COMMUNITIES REPORT')
 print()
 
 
+
 # ---- 2. Overview ----
 
 print('Total number of communities:', len(communities))
-print('Total population:', communities['population'].sum())
+print(f"Total population:, {communities['population'].sum():,}")
 print()
 
 
@@ -57,4 +58,4 @@ largest = country_comms.iloc[0]
 
 print(f'Number of communities in {COUNTRY}:', len(country_comms))
 print(f'Largest community in {COUNTRY}:', largest['name'])
-print('Population:', largest['population'])
+print(f"Population:, {largest['population']:,}")
